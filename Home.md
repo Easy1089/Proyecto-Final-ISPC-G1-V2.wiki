@@ -6,7 +6,7 @@
 Topic | Description
 -- | --
 [Team](./01-Team)  | Integrantes del grupo 
-[Planning](./02-planning)| Resumen de lo realizado planning
+[Planning](./02-Planning)| Resumen de lo realizado planning
 [Sprint 0](./03-Sprint0) | Resumen de lo realizado en el Sprint 0
 [Sprint 1](./04-Sprint1) | Resumen de lo realizado en el Sprint 1
 [Sprint 2](./05-Sprint2) | Resumen de lo realizado en el Sprint 2
