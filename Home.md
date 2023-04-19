@@ -12,8 +12,5 @@ Topic | Description
 [Sprint 2](./05-Sprint2) | Resumen de lo realizado en el Sprint 2
 [Daily](./06-Daily)| Resumen de Daily
 [Retro](./07-Retro)| Retrospectiva de los Sprint 0, 1 y 2
-[Frontend](./08-landing)| Descripcion de lo realizado para landing page del proyecto
-[Link Video](./09-video)| Link a video de presentacion de todo el proyecto. 
-[Link Sitio Institucional](./10-wordpress)| Link a sitio de presentacion de todo el proyecto en Wordpress
 </body>
 </html>
