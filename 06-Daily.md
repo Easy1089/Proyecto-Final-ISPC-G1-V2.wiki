@@ -4,16 +4,16 @@ Fecha Inicio = 24/04/2023 -  Fecha de Fin = 05/05/2023
 
 **Daily 1:**
 
-Registración de formulario de integrantes del grupo
-Creación del repositorio de trabajo para el proyecto de e-commerce desde cero. (el proyecto anterior era un sistema de gestion de escritorio)
-Configuración de las ramas de trabajo con Git Flow
+* Registración de formulario de integrantes del grupo
+* Creación del repositorio de trabajo para el proyecto de e-commerce desde cero. (el proyecto anterior era un sistema de gestion de escritorio)
+* Configuración de las ramas de trabajo con Git Flow
 
 **Daily 2:**
 
-Organización de tareas entre los integrantes del grupo, se realizo division de trabajo en grupos con division de sectores del template. 
-Generacion de documentacion del proyecto
-Generación de Backlog y division de sprints
-Organización de la operatoria de subida de Código del proyecto a Github
+* Organización de tareas entre los integrantes del grupo, se realizo division de trabajo en grupos con division de sectores del template. 
+* Generacion de documentacion del proyecto
+* Generación de Backlog y division de sprints
+* Organización de la operatoria de subida de Código del proyecto a Github
 
 
 **# Sprint 1**
@@ -22,19 +22,19 @@ Fecha Inicio = 24/04/2023 -  Fecha de Fin = 05/05/2023
 
 **Daily 1:**
 
-Generación de templates tentativos del proyecto a desarrollar.
-Selección de diseño de front end en Angular a desarrollar
-Desarrollo de formularios de alta de usuario, login y reset de clave
-Maquetación de secciones de front end  y routing en Angular.
-Subida de codigo a repositorio remoto de Git.
+* Generación de templates tentativos del proyecto a desarrollar.
+* Selección de diseño de front end en Angular a desarrollar
+* Desarrollo de formularios de alta de usuario, login y reset de clave
+* Maquetación de secciones de front end  y routing en Angular.
+* Subida de codigo a repositorio remoto de Git.
 
 **Daily 2:**
 
-Generacion de documentacion para aplicativo. ( DER, Normalizacion, Diagrama de clases y Casos de usos)
-Desarrollo de script de creacion de BD.
-Diseño de BD del proyecto.
-Subida de documentación a repositorio remoto.
-Subida de features al repositorio remoto.
+* Generacion de documentacion para aplicativo. ( DER, Normalizacion, Diagrama de clases y Casos de usos)
+* Desarrollo de script de creacion de BD.
+* Diseño de BD del proyecto.
+* Subida de documentación a repositorio remoto.
+* Subida de features al repositorio remoto.
 
 
 
