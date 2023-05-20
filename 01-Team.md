@@ -9,9 +9,9 @@
 
 ** No participan mas del trabajo grupal **
 
-Ana Eugenia Abregú: Analista, diseñador y programador.Usuario Github: AEugenia89
-Jesica Amaya: Analista, diseñador y programador Usuario Github: jesicaeamaya
-Dalma Ponce: Analista, diseñador y programador. Usuario Github: dalmaponce
+*Ana Eugenia Abregú: Analista, diseñador y programador.Usuario Github: AEugenia89
+*Jesica Amaya: Analista, diseñador y programador Usuario Github: jesicaeamaya
+*Dalma Ponce: Analista, diseñador y programador. Usuario Github: dalmaponce
 
 
 
