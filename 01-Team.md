@@ -7,7 +7,7 @@
 * Salvador Beron:Analista, diseñador y programador
 
 
-** No participan mas del trabajo grupal **
+**** No participan mas del trabajo grupal ****
 
 * Ana Eugenia Abregú: Analista, diseñador y programador.Usuario Github: AEugenia89
 * Jesica Amaya: Analista, diseñador y programador Usuario Github: jesicaeamaya
