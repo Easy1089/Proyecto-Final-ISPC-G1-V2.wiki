@@ -37,25 +37,25 @@ Fecha Inicio = 24/04/2023 -  Fecha de Fin = 05/05/2023
 * Subida de features al repositorio remoto.
 
 
-# Sprint 1
+**# Sprint 2**
 
 Fecha Inicio = 08/05/2023 - Fecha de Fin = 21/05/2023
 
-Daily 1:
+**Daily 1:**
 
-Maquetación de secciones de front end y routing en Angular.
-Desarrollo del front end con routing, databinding, servicios, json server para consumom de datos, programacion reactiva.
-Subida de codigo a repositorio remoto de Git.
+* Maquetación de secciones de front end y routing en Angular.
+* Desarrollo del front end con routing, databinding, servicios, json server para consumom de datos, programacion reactiva.
+* Subida de codigo a repositorio remoto de Git.
 
 
-Daily 2:
-Generacion de Backend.
-Configuracion de Panel de administracion de Django.
-ABM de productos segun categoria.
-Modelado de Clases
-Refinar aspectos del front end faltantes debido a baja de integrantes del grupo, se distribuyeron trabajos pendientes.
-Subida de documentación a repositorio remoto.
-Subida de features al repositorio remoto.
+**Daily 2:**
+* Generacion de Backend.
+* Configuracion de Panel de administracion de Django.
+* ABM de productos segun categoria.
+* Modelado de Clases
+* Refinar aspectos del front end faltantes debido a baja de integrantes del grupo, se distribuyeron trabajos pendientes.
+* Subida de documentación a repositorio remoto.
+* Subida de features al repositorio remoto.
 
 
 
