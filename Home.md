@@ -13,5 +13,6 @@ Topic | Description
 [Sprint 3](./06-Sprint3) | Resumen de lo realizado en el Sprint 3
 [Daily](./07-Daily)| Resumen de Daily
 [Retro](./08-Retro)| Retrospectiva de los Sprint 0, 1, y 3
+[Releases](./09-Retro)| Releases 
 </body>
 </html>
