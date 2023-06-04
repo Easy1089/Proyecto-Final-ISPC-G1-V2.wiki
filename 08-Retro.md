@@ -35,7 +35,7 @@ Division de grupos de integrantes con asignacion de tareas especificas del proye
 
 # Retro Sprint 2
 
-**__**Que salio bien? **__**
+__**Que salio bien? **__
 
 Se logro realizar el sitio funcional en cuanto a los requerimientos solicitados. Hubo confusion debido a la falta de material en tiempo y forma pese a eso se logro realizar lo planteado. Se sufrio la baja de tres integrantes del equipo lo cual produjo una re distribucion de tareas en corto plazo de tiempo. 
 
