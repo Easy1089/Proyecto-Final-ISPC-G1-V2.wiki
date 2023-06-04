@@ -62,7 +62,7 @@ Fecha Inicio = 08/05/2023 - Fecha de Fin = 21/05/2023
 
 Fecha Inicio = 22/05/2023 - Fecha de Fin = 04/06/2023
 
-Daily 1:
+**Daily 1:**
 * Registro de usuarios.
 * Login de usuarios.
 * Modelado de Clases
@@ -70,7 +70,7 @@ Daily 1:
 * Subida de codigo a repositorio remoto de Git.
 * Subida de documentación a repositorio remoto.
 
-Daily 2:
+**Daily 2:**
 * Registro/Alta de al menos tres productos desde el panel de control de administrador.
 * Tablero de control planteados en front con rol admin y usuario registrado.
 * Modelado de Clases
