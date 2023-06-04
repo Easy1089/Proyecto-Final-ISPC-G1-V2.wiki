@@ -5,16 +5,3 @@
 
 ¿cómo lo vamos a conseguir?” Definiendo alcance del proyecto a realizar. Generando product backlog en base al alcance del proyecto definido. Realizando la division de tareas del equipo en tareas definidas en el tablero Kanban del proyecto. Estableciendo plazos de entrega de las tareas realizadas por cada integrante del equipo y con revision previa de todo el grupo mas el scrum master (Daily sessions).
 
-## Sprint 1
-**Sprint goal ya definido: Generar la documentacion que respalde el desarrollo del proyecto.**
-“¿Qué podemos hacer en esta iteración?”
-“¿cómo lo vamos a conseguir?”
-## Sprint 2
-**Sprint goal ya definido: Generar la documentacion que respalde el desarrollo del proyecto.**
-“¿Qué podemos hacer en esta iteración?”
-“¿cómo lo vamos a conseguir?”
-
-## Sprint 3
-**Sprint goal ya definido: Generar la documentacion que respalde el desarrollo del proyecto.**
-“¿Qué podemos hacer en esta iteración?”
-“¿cómo lo vamos a conseguir?”
