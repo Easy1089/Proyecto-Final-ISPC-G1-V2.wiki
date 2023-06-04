@@ -52,7 +52,7 @@ Mayor participacion en las meet donde se revisa el codigo realizado para subir a
 
 # Retro Sprint 3
 
-_**Que salio bien? **_
+**__**Que salio bien? **__**
 
 Se logro realizar el sitio funcional con conexion backend y front end con Django Api Rest Framework.
 Pese a la falta de documentacion completa y clases orientadoras en cuanto cual es el limite de accion del sprint se logro realizar
