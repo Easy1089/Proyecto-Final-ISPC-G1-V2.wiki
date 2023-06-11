@@ -71,7 +71,7 @@ Sostener comunicacion a traves de los canales habilitados.
 Mayor participacion en las meet donde se revisa el codigo realizado para subir a Github.
 
 
-Retro Sprint 4
+# **Retro Sprint 4**
 
 
 **_Que salio bien?_**
