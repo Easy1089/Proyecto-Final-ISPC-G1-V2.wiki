@@ -14,5 +14,9 @@ Topic | Description
 [Daily](./07-Daily)| Resumen de Daily
 [Retro](./08-Retro)| Retrospectiva de los Sprint 0, 1, y 3
 [Releases](./09-Retro)| Releases 
+[Proyecto](./10-Proyecto)| Proyecto Kanban
+[Video](./11-Video)| Video grupal
 </body>
 </html>
+
+
