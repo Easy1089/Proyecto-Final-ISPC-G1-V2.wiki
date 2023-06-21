@@ -75,12 +75,12 @@ Mayor participacion en las meet donde se revisa el codigo realizado para subir a
 
 
 **_Que salio bien?_**
-
-
+Se logro realizar un proyecto con funcionalidad y estetica.
 
 
 _**Que podemos mejorar?**_
+Lo mismo que en los sprint anteriores.
+El desarrollo del proyecto se vio afectado por la partida de gran cantidad de sus integrantes originales. 
+Se realizo distribucion de tareas entre los miembros que quedaron siendo esto mayor esfuerzo a la hora de presentar los sprints.
 
 
-
-Plan de Accion
