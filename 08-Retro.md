@@ -83,4 +83,9 @@ Lo mismo que en los sprint anteriores.
 El desarrollo del proyecto se vio afectado por la partida de gran cantidad de sus integrantes originales. 
 Se realizo distribucion de tareas entre los miembros que quedaron siendo esto mayor esfuerzo a la hora de presentar los sprints.
 
+PLAN DE ACCION
+Entregar lo faltante del backend.
+Completar documentacion y wiki. 
+
+
 
